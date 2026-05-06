@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cloudflare Pages Deployment</title>
+    <!-- Tích hợp Tailwind CSS qua CDN để test nhanh giao diện -->
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-50 min-h-screen flex items-center justify-center font-sans antialiased">
+    <div class="max-w-lg w-full bg-white rounded-2xl shadow-xl p-8 text-center border border-slate-100">
+        <div class="mb-6 inline-flex items-center justify-center w-16 h-16 rounded-full bg-green-100 text-green-500">
+            <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+            </svg>
+        </div>
+        
+        <h1 class="text-3xl font-extrabold text-slate-800 mb-4">Deploy Thành Công! 🚀</h1>
+        <p class="text-slate-600 mb-8 leading-relaxed">
+            Đây là trang web tĩnh được deploy tự động thông qua luồng CI/CD từ GitHub sang Cloudflare Pages.
+        </p>
+
+        <div class="bg-slate-50 text-slate-700 rounded-xl p-5 mb-8 text-left text-sm border border-slate-200">
+            <strong class="block text-slate-900 mb-2">Môi trường phát triển dự kiến:</strong>
+            <ul class="space-y-2">
+                <li class="flex items-center">
+                    <span class="w-2 h-2 bg-blue-500 rounded-full mr-2"></span>
+                    React & TypeScript
+                </li>
+                <li class="flex items-center">
+                    <span class="w-2 h-2 bg-red-500 rounded-full mr-2"></span>
+                    TanStack Query (State Management)
+                </li>
+                <li class="flex items-center">
+                    <span class="w-2 h-2 bg-cyan-500 rounded-full mr-2"></span>
+                    Tailwind CSS
+                </li>
+            </ul>
+        </div>
+
+        <div class="text-sm text-slate-400">
+            Sẵn sàng để tích hợp các API Microservices từ Backend.
+        </div>
+    </div>
+</body>
+</html>
